@@ -1,16 +1,34 @@
-## Hi there 👋
+Hey, I'm Ninad! 👋
 
-<!--
-**Ninad22256/Ninad22256** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist | B.Sc. Data Science & Analytics
 
-Here are some ideas to get you started:
+🎓 B.Sc. Data Science & Analytics Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Programming and Technology.
+
+🌱 Currently Learning
+
+- C Programming
+- Python
+- Data Structures & Algorithms
+- SQL
+- Data Science
+
+🎯 Goals
+
+- Build real-world projects
+- Participate in Hackathons
+- Develop problem-solving skills
+- Explore Artificial Intelligence
+
+🛠️ Technologies
+
+- C
+- Python (Learning)
+- Git & GitHub
+
+📊 My Developer Journey
+
+Learning, building and improving every day!
+
+⭐ Thanks for visiting my profile!
