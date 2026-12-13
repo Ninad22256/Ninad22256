@@ -32,3 +32,16 @@ Aspiring Data Scientist | B.Sc. Data Science & Analytics
 Learning, building and improving every day!
 
 ⭐ Thanks for visiting my profile!
+
+
+
+🛠️ Languages & Tools
+
+
+📊 My Goals
+
+- [ ] Master C Programming
+- [ ] Learn Python
+- [ ] Learn SQL
+- [ ] Build my first Data Science project
+- [ ] Participate in a Hackathon
